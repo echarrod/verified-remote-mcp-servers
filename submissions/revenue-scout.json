@@ -1,0 +1,8 @@
+{
+  "name": "Revenue Scout",
+  "url": "https://revenuescout.ai/api/mcp",
+  "category": "Marketing & SEO",
+  "site": "https://revenuescout.ai/product/agents",
+  "auth": "OAuth",
+  "maintainer": "Akii Technologies"
+}
