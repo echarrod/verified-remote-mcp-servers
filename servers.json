@@ -30548,6 +30548,20 @@
     }
   },
   {
+    "slug": "revenue-scout",
+    "name": "Revenue Scout",
+    "url": "https://revenuescout.ai/api/mcp",
+    "category": "Marketing & SEO",
+    "auth": "OAuth",
+    "maintainer": "Akii Technologies",
+    "site": "https://revenuescout.ai/product/agents",
+    "check": {
+      "status": "auth_required",
+      "checkedAt": "2026-12-01T22:04:05.257Z",
+      "toolCount": null
+    }
+  },
+  {
     "slug": "revid",
     "name": "Revid",
     "url": "https://www.revid.ai/api/mcp",

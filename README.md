@@ -2,7 +2,7 @@
 
 Every server is checked with a real MCP handshake: initialize + tools/list for open servers, and a 401 auth challenge for protected ones. Failures are removed. PRs are checked automatically and merged within a day — no waiting months. Checks are dated observations; auth challenges establish reachability, and we never invoke tools.
 
-2985 servers · 1795 handshakes passed · 1190 require authentication · 18 categories
+2986 servers · 1795 handshakes passed · 1191 require authentication · 18 categories
 
 [Add a server](CONTRIBUTING.md) · [Data license: CC BY 4.0](LICENSE-DATA) · [Code license: MIT](LICENSE)
 
@@ -1076,6 +1076,7 @@ Every server is checked with a real MCP handshake: initialize + tools/list for o
 | [Proofsource](https://appside.build/mcp-servers/proofsource/) | <code>https://app.proofsource.co/v1/mcp</code> | OAuth | ✅ handshake · 15 tools | [Proofsource](https://proofsource.co/ai-assistants) |
 | [QRFLOW.codes](https://appside.build/mcp-servers/qrflow-codes/) | <code>https://qrflow.codes/mcp</code> | OAuth | 🔐 auth required | [QRFLOW.codes](https://qrflow.codes/) |
 | [Recall Kitchen](https://appside.build/mcp-servers/recall-kitchen/) | <code>https://app.recallkitchen.com/mcp</code> | API Key | ✅ handshake · 20 tools | [Recall Kitchen](https://github.com/Recall-Kitchen/rk-mcp) |
+| [Revenue Scout](https://appside.build/mcp-servers/revenue-scout/) | <code>https://revenuescout.ai/api/mcp</code> | OAuth | 🔐 auth required | [Akii Technologies](https://revenuescout.ai/product/agents) |
 | [Rillow](https://appside.build/mcp-servers/rillow/) | <code>https://rillow.ai/mcp</code> | other | 🔐 auth required | [Rillow](https://rillow.ai/) |
 | [Roster](https://appside.build/mcp-servers/roster/) | <code>https://roster-ivory-zeta.vercel.app/api/mcp</code> | other | ✅ handshake · 23 tools | [Roster](https://roster-ivory-zeta.vercel.app/) |
 | [SeeGeo](https://appside.build/mcp-servers/seegeo/) | <code>https://see-geo.com/mcp/anonymous</code> | Open | ✅ handshake · 3 tools | [SeeGeo](https://see-geo.com/) |
